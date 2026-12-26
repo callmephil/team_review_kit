@@ -1,0 +1,31 @@
+include: package:very_good_analysis/analysis_options.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+  exclude:
+    - build/**
+
+linter:
+  rules:
+    # A name that says it needs no doc repeating it.
+    public_member_api_docs: false
+
+dart_code_metrics:
+  extends:
+    - recommended
+  metrics-exclude:
+    - test/**
+  rules:
+    - prefer-single-widget-per-file:
+        ignore-private-widgets: true
+    - prefer-trailing-comma: true
+    - unnecessary-trailing-comma: true
+    - avoid-inferrable-type-arguments: true
+    - avoid-dynamic: true
+    - prefer-correct-callback-field-name: true
+    - avoid-unsafe-collection-methods: true
+    - prefer-boolean-prefixes: true
+    - avoid-returning-widgets: true

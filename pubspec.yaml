@@ -1,0 +1,22 @@
+name: team_review_kit
+description: Lets the people who test a Flutter app comment on any part of its screen, with where that part is in the app and in its code.
+version: 0.1.0
+topics:
+  - feedback
+  - comments
+  - review
+  - testing
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  material_ui: ^1.11.1
+  very_good_analysis: ^11.1.0
